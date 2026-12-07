@@ -58,6 +58,9 @@ Follow `/home/felip/projetos/forge/docs/OPTIONAL_TOOLS.md`. Read the setting, ch
   into a clearly named folder under the Windows user's Downloads, file by file (a
   file open in Windows may fail to copy; say which failed). Opening a `.blend` there
   needs Blender on Windows.
+- **To print it:** a model meant for a 3D printer goes to `cad-modeler` and the print
+  team (`print-director`), which check strokes, gaps and supports; a render or a Blender
+  sculpt is not print-ready on its own.
 - Downloaded models and textures have licenses: check before using, and say what
   they are. Heavy files stay out of git.
 

@@ -113,7 +113,7 @@ maintains its own roster over time.
 
 ## Status
 
-Architecture documented, 19 specialist agents included in two teams — the product team (Build phase) and the creative studio (brand, content, video, motion, 3D):
+Architecture documented, 24 specialist agents included in three teams — the product team (Build phase), the creative studio (brand, content, video, motion, 3D) and the 3D printing team (modeling, slicing, pre-print review, failure analysis):
 
 | Agent | Role |
 |---|---|
@@ -136,8 +136,13 @@ Architecture documented, 19 specialist agents included in two teams — the prod
 | `audio` | Transcription with timing, speaker ID, cleanup, narration, music, mix |
 | `3d-artist` | 3D models and renders (Blender by script when available) |
 | `media-qa` | Independent frame-by-frame review of finished media; never edits |
+| `print-director` | Front door of the 3D printing team: briefing, options, delegation, cost and queue |
+| `cad-modeler` | Parametric CAD by code for printable parts, final-size STL/3MF |
+| `slicer` | 3MF, profile, colors, plate, hand-placed tree supports, time and grams |
+| `print-qa` | Independent pre-print review against the checklist; never edits |
+| `print-diagnostics` | Failure analysis; every diagnosis ends in a lesson in the checklist |
 
-`design`, `compliance`, `analytics` and `docs` serve both teams.
+`design`, `compliance`, `analytics` and `docs` serve the product and creative teams; `3d-artist` and `design` also serve the print team. Playbook: [`docs/playbooks/3d-printing.md`](docs/playbooks/3d-printing.md).
 
 ## License
 
