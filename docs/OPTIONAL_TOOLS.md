@@ -18,6 +18,21 @@ blender: on
   use it. If not, mention once that it's optional and how to install it, then
   continue with the alternatives.
 
+## 3D printing notes
+
+Used by the print team (`print-director`, `cad-modeler`, `slicer`, `print-qa`,
+`print-diagnostics`). Not software: a folder with the person's own printing knowledge
+(printer and slicer, approved profiles, filament slots, a checklist of lessons, prices).
+
+```
+print3d-notes: /path/to/notes-folder
+```
+
+The agents read the folder's index and lessons file before each piece, and
+`print-diagnostics` writes new lessons into it. Without the line they ask once, and
+without notes they ask for the printer, nozzle, slicer and filament before assuming.
+The notes outrank `docs/playbooks/3d-printing.md` where they disagree.
+
 ## Blender
 
 Used by `3d-artist`. To install on Linux or WSL, no admin needed:

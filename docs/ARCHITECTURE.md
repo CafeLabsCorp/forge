@@ -212,7 +212,7 @@ is deliberately not tied to any specific product domain or tech stack — treat
 each specialist file as a template to adapt to your own stack, team roles, and
 decision-making priorities.
 
-## Two front doors: product and studio
+## Three front doors: product, studio and print
 
 `orchestrator` leads software products through Build-Measure-Learn.
 `creative-director` leads brand, campaign, content and video work through concept
@@ -221,6 +221,14 @@ and staged approval, delegating to `content-strategist`, `design`, `motion`,
 `compliance`, `analytics` and `docs` serve both. A subagent can delegate to another
 within the runtime's depth limit; the leads fall back to naming the sequence for the
 user if delegation isn't available.
+
+`print-director` leads the 3D printing team: `cad-modeler` (parametric parts), `slicer`
+(3MF, profile, colors, plate, hand-placed supports), `print-qa` (independent pre-print
+review, never edits) and `print-diagnostics` (failure analysis that ends in a lesson in
+the user's checklist), with `3d-artist` for organic shapes and `design` for art and
+labels. Their shared rules are `docs/playbooks/3d-printing.md`; the person's own printer,
+profiles and past lessons stay in their notes, found through `print3d-notes` in
+`.local/tools.conf`.
 
 ## Medium playbooks and shared references
 
