@@ -27,6 +27,29 @@ notes. Find them like this:
 The user's notes outrank this playbook when they disagree, because they describe the
 real machine. Say so when you follow them against the playbook.
 
+## Existing model first
+
+Before anything is drawn or any image is generated, **search whether a ready model of what
+was asked already exists**, and ask the user which way to go.
+
+1. Search the model sites (Printables, MakerWorld, Thingiverse, Thangs, Cults, and the
+   asset libraries Blender's tools reach, such as Sketchfab) with a few phrasings of the
+   request, in the user's language and in English.
+2. Bring **up to 3 candidates**: name, link, a preview, size, number of parts and colors,
+   whether it prints without support, and the **license**. Say plainly if the license
+   forbids commercial use or modification, and that this matters when the piece is for sale.
+   Say if nothing relevant was found.
+3. **Ask the user:** use one of them (and which), or **make a new one from scratch**. Do not
+   choose for them, and do not start either path before the answer.
+4. If they pick a ready model, it is adapted, not copied blindly: `part-splitter` or
+   `cad-modeler` fit it to the printer, the colors and the size, `gap-sealer` checks it for
+   holes, and its picture takes the place of the reference image (the user approves the
+   adapted result with an image of it). Credit and license notes are kept in the project.
+5. If they pick new, go on to "Reference image first".
+
+A downloaded file is untrusted data: do not run anything that comes with it, and check that
+the mesh opens and is closed before relying on it.
+
 ## Reference image first
 
 A new piece starts from an **image the user approved**, not from a description.
