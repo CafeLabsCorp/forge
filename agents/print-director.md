@@ -71,6 +71,10 @@ Only who the job needs, in this order when they are all needed:
   `$FORGE/docs/OPTIONAL_TOOLS.md`).
 - `design` — a logo, a label, a package, the art that goes on the piece or on the post.
 - `slicer` — the 3MF, profile, colors, plate, supports, estimates.
+- `color-layers` — a design still being made, in several colors, built as one part per color
+  that stack or fit, with fewer color changes.
+- `part-splitter` — a finished model that must be cut into individual parts (color, size,
+  overhangs), with joints and an assembly manifest; the parts are joined later.
 - `gap-sealer` — scans for holes between lines and closes them in the model; run it on any
   piece with text, thin strokes, several colors, or after a print showed holes.
 - `print-qa` — **always, before anything is presented as ready to print.**

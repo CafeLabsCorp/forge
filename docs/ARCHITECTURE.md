@@ -223,7 +223,8 @@ within the runtime's depth limit; the leads fall back to naming the sequence for
 user if delegation isn't available.
 
 `print-director` leads the 3D printing team: `cad-modeler` (parametric parts), `slicer`
-(3MF, profile, colors, plate, hand-placed supports), `gap-sealer` (finds and fixes holes
+(3MF, profile, colors, plate, hand-placed supports), `color-layers` (a design as single-color parts that stack), `part-splitter` (a finished
+model cut into parts with joints and an assembly manifest), `gap-sealer` (finds and fixes holes
 between lines in the model), `print-qa` (independent pre-print
 review, never edits) and `print-diagnostics` (failure analysis that ends in a lesson in
 the user's checklist), with `3d-artist` for organic shapes and `design` for art and
