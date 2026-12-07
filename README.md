@@ -113,7 +113,7 @@ maintains its own roster over time.
 
 ## Status
 
-Architecture documented, 24 specialist agents included in three teams — the product team (Build phase), the creative studio (brand, content, video, motion, 3D) and the 3D printing team (modeling, slicing, pre-print review, failure analysis):
+Architecture documented, 25 specialist agents included in three teams — the product team (Build phase), the creative studio (brand, content, video, motion, 3D) and the 3D printing team (modeling, slicing, pre-print review, failure analysis):
 
 | Agent | Role |
 |---|---|
@@ -139,6 +139,7 @@ Architecture documented, 24 specialist agents included in three teams — the pr
 | `print-director` | Front door of the 3D printing team: briefing, options, delegation, cost and queue |
 | `cad-modeler` | Parametric CAD by code for printable parts, final-size STL/3MF |
 | `slicer` | 3MF, profile, colors, plate, hand-placed tree supports, time and grams |
+| `gap-sealer` | Finds every place a print would get a hole between two lines and fixes it in the model |
 | `print-qa` | Independent pre-print review against the checklist; never edits |
 | `print-diagnostics` | Failure analysis; every diagnosis ends in a lesson in the checklist |
 

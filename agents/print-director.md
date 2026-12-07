@@ -71,6 +71,8 @@ Only who the job needs, in this order when they are all needed:
   `$FORGE/docs/OPTIONAL_TOOLS.md`).
 - `design` — a logo, a label, a package, the art that goes on the piece or on the post.
 - `slicer` — the 3MF, profile, colors, plate, supports, estimates.
+- `gap-sealer` — scans for holes between lines and closes them in the model; run it on any
+  piece with text, thin strokes, several colors, or after a print showed holes.
 - `print-qa` — **always, before anything is presented as ready to print.**
 - `print-diagnostics` — when something already printed went wrong.
 - Content and the posts for the shop belong to the creative studio (`creative-director`
