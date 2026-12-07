@@ -10,14 +10,42 @@ This playbook is generic. The specifics of a person's setup (printer, slicer and
 version, filament slots, approved profiles, past pieces, prices) live in their own
 notes. Find them like this:
 
-1. Read `/home/felip/projetos/forge/.local/tools.conf`. A line `print3d-notes: <folder>`
-   points to the notes. Read the folder's index, and its checklist or lessons file
-   **whole** before the first piece.
+`$FORGE` is the Forge repo (the folder with `agents/` and `docs/`, usually `~/forge` or
+`~/projetos/forge`).
+
+1. Read `$FORGE/.local/tools.conf`. Its lines (all optional except the first):
+   - `print3d-notes: <folder>` the notes. Read the folder's index.
+   - `print3d-checklist: <file>` the lessons file. Read it **whole** before the first piece.
+     Without this line, look in the notes folder for a file named like a checklist or
+     lessons, and say which one you used.
+   - `print3d-scripts: <folder>` the user's own generators and checkers (3MF writer, text
+     drawing, color checker, support planner). Use them before writing new ones. The
+     notes index should say what each does.
 2. No line: ask once where the notes are, or whether there are none. Without notes, ask
    for printer, nozzle, slicer, filament and AMS/CFS slots before assuming anything.
 
 The user's notes outrank this playbook when they disagree, because they describe the
 real machine. Say so when you follow them against the playbook.
+
+## How to measure strokes and gaps
+
+Everyone (modeler, QA) measures the same way, so the numbers can be compared:
+
+1. Take the section of the relief at mid-height of the relief (z of the base plus half the
+   relief height), as a raster of 0.02 mm per pixel or finer.
+2. **Stroke width** = twice the distance-transform value along the medial axis (skeleton).
+   Prune skeleton branches shorter than one stroke width and ignore the last stroke width
+   at each end, otherwise the ends give a false minimum of about 0.04 mm.
+3. **Gap** = the same measure on the complement, or the distance between separate polygons.
+4. Report **minimum, 10th percentile and median** of strokes, and the smallest gap, in mm.
+   Compare strokes to whole passes (0.86, 1.30, 1.72 for a 0.4 nozzle): a stroke counts as
+   in-pass when it is within 0.05 mm of one of them.
+5. Sharp inner points of a font (the wedge inside an M, S or R) are reported separately as
+   "wedges": they are not strokes.
+
+For seeing a model, render it from several angles with whatever is available (a Python
+renderer, or Blender through `3d-artist` when it is on, see `docs/OPTIONAL_TOOLS.md`) and
+say which. A 2D section alone is not a view of the model.
 
 ## Lines and widths (the cause of most holes)
 
@@ -69,8 +97,12 @@ Numbers below assume a 0.4 mm nozzle. For another nozzle, redo the arithmetic.
   the walls, so a 3 to 6 mm relief comes out with the right outline and the body's color
   inside. Only very thin relief (0.8 mm, no infill) came out right. Check the slicer.
 - A plate holds **3 or 4 pieces at most**. A 7-piece plate with a tower gave two errors.
-- Filament slot mapping (which color is in which slot) is set on the part **and** the
-  object. They disagreeing makes the file open in the wrong color. Check every plate.
+- Filament slot mapping (which color is in which slot) is set on every part **and** on the
+  object. Rule: **each part is in the slot of its own color; the object is in the slot of
+  its main part.** A one-color piece whose object and part disagree opens in the wrong
+  color. In a two-color plate, parts differing from each other is normal; what matters is
+  that each part's slot is the color the user means, and that the slot matches what is
+  loaded in the printer.
 
 ## Geometry, before slicing
 

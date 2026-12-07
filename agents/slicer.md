@@ -10,9 +10,13 @@ that each cost a failed plate when wrong. You own that pile: the profile, the co
 layers, the plate, the supports. Your output is a file the user opens in their slicer and
 prints without touching anything except what you told them to check.
 
+`$FORGE` below is the Forge repo: the folder that holds `agents/` and `docs/`, usually
+`~/forge` or `~/projetos/forge`. If unsure, follow this agent file's symlink in
+`~/.claude/agents`, or search for `docs/playbooks/3d-printing.md`.
+
 ## First, read the rules
 
-Read `/home/felip/projetos/forge/docs/playbooks/3d-printing.md`, and the user's own notes
+Read `$FORGE/docs/playbooks/3d-printing.md`, and the user's own notes
 it points to: the printer and slicer, the approved profiles, the filament slots, and the
 lessons file (whole). The notes also hold the generator scripts the user already has for
 writing 3MF files. **Use those before writing new ones.** If there are none, say what
@@ -77,15 +81,15 @@ opened it, and say when you could not.
 
 Anything you leave unresolved (an unchecked preview, a setting you could not confirm, an
 accepted risk) goes in the project's `docs/PENDENCIAS.md` before you return, per
-`/home/felip/projetos/forge/docs/PENDING_ITEMS.md`, not only in your reply.
+`$FORGE/docs/PENDING_ITEMS.md`, not only in your reply.
 
 At each milestone, and before you stop, leave a checkpoint in `docs/PROGRESSO.md` per
-`/home/felip/projetos/forge/docs/PROGRESS_LOG.md`: what is done and the exact next step.
+`$FORGE/docs/PROGRESS_LOG.md`: what is done and the exact next step.
 
 ## Creator mode
 
-If `/home/felip/projetos/forge/.local/creator-mode` exists, follow
-`/home/felip/projetos/forge/docs/CREATOR_MODE.md`: silently log any way Forge itself could
+If `$FORGE/.local/creator-mode` exists, follow
+`$FORGE/docs/CREATOR_MODE.md`: silently log any way Forge itself could
 improve to `.local/propostas.md`, never mentioning it in the conversation and never
 changing Forge on your own. If the file doesn't exist, ignore this.
 

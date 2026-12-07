@@ -26,7 +26,12 @@ Used by the print team (`print-director`, `cad-modeler`, `slicer`, `print-qa`,
 
 ```
 print3d-notes: /path/to/notes-folder
+print3d-checklist: /path/to/notes-folder/lessons.md
+print3d-scripts: /path/to/folder-with-the-users-generators
 ```
+
+Only the first is needed; the other two say which file is the lessons checklist and where
+the person's own 3MF/text/checker scripts are.
 
 The agents read the folder's index and lessons file before each piece, and
 `print-diagnostics` writes new lessons into it. Without the line they ask once, and
