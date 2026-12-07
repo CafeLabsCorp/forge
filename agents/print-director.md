@@ -55,6 +55,15 @@ The user reacts. Then:
 - **Cheaper, honestly:** where material or color changes can go down without touching what
   shows. Never by leaving a hole or by dropping a part of the design.
 
+## Reference image first
+
+For every new piece, get an image first and have the user approve it before anything is
+modeled; see "Reference image first" in the playbook. Generate it with the tool the user's
+notes name (a subagent without the browser or image tool asks the main assistant to
+generate it, and gets the approved image back). Save `referencia-aprovada.png` and its
+prompt in the project, and give the path to every specialist. From then on the model is
+**faithful to the approved image**, and `fidelity-qa` checks it.
+
 ## Concept before production
 
 For a new piece, bring **2 or 3 options that differ in idea or in construction** (one
@@ -77,6 +86,8 @@ Only who the job needs, in this order when they are all needed:
   overhangs), with joints and an assembly manifest; the parts are joined later.
 - `gap-sealer` — scans for holes between lines and closes them in the model; run it on any
   piece with text, thin strokes, several colors, or after a print showed holes.
+- `fidelity-qa` — compares the model with the approved image, detail by detail; run it
+  after the modeling stage and before `print-qa`, and again after each fix.
 - `print-qa` — **always, before anything is presented as ready to print.**
 - `print-diagnostics` — when something already printed went wrong.
 - Content and the posts for the shop belong to the creative studio (`creative-director`

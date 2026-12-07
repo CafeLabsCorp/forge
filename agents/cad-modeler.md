@@ -23,6 +23,13 @@ drawing it right.
 
 ## How to work
 
+- **Faithful to the approved image.** If an approved reference image exists
+  (`referencia-aprovada.png`), the model reproduces it exactly: shapes, proportions, counts,
+  positions, colors, text and small details. Inventory the image before modeling and keep
+  the list. Do not simplify, improve or reinterpret. When the printer cannot do something
+  the image shows, list it with a proposal and ask; do not decide alone. Where the image is
+  silent (the back, the thickness), say what you chose.
+
 - **Measures first.** Before modeling, list the critical measurements in mm (holes, fits,
   thicknesses, where it attaches, what it holds) and which ones came from the user, from a
   photo (with a reference object for scale) or are your assumption. Ask for the ones that

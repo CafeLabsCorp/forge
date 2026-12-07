@@ -21,7 +21,8 @@ Use the user's existing scripts for writing parts before writing new ones.
 
 ## How to work
 
-1. **Take the design as it is.** List every color and where it sits in X, Y and Z. Do not
+1. **Take the design as it is,** and when there is an approved reference image
+   (`referencia-aprovada.png`) the layers must reproduce it exactly, detail by detail. List every color and where it sits in X, Y and Z. Do not
    drop a part because it looks hidden or transparent: ask first, and say what is lost.
 2. **Make the colors an exact division of the outline.** No overlap and no gap between
    two colors on the same layer, no sliver of near-zero area. Fix the source, not the

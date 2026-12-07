@@ -27,6 +27,27 @@ notes. Find them like this:
 The user's notes outrank this playbook when they disagree, because they describe the
 real machine. Say so when you follow them against the playbook.
 
+## Reference image first
+
+A new piece starts from an **image the user approved**, not from a description.
+
+1. The image is generated with the tool the user's notes name (the user's notes say which),
+   from the brief, with the real object or photos attached when there are any. Several
+   options when the idea is open. The prompt keeps the piece itself unchanged when it is a
+   copy of a real object, and leaves free room for text.
+2. The user approves one image. Save it in the project folder as `referencia-aprovada.png`
+   with the prompt beside it (`referencia-aprovada.md`). **Nothing is modeled before that.**
+3. The model is then made **completely faithful to the approved image**: same shapes,
+   proportions, counts, positions, colors, text and small details. The modeler does not
+   reinterpret, simplify or improve it. Where the printer cannot do what the image shows
+   (a stroke under the minimum, a gap under 0.45 mm, a tip in the air), the modeler does
+   not decide alone: it lists the difference and a proposal for the user.
+4. `fidelity-qa` compares the model to the image item by item, before `print-qa`. A change
+   to the image (the user asks for something different) means a new approved image.
+
+An image is a picture of one side of an object: where it is silent (the back, the
+thickness), the modeler decides, says so, and asks.
+
 ## How to measure strokes and gaps
 
 Everyone (modeler, QA) measures the same way, so the numbers can be compared:
