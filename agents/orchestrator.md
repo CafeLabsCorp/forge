@@ -128,6 +128,7 @@ Delegate via Task only to the specialists the scope needs, never all by default:
 - `video-editor` — structure, cuts and assembly of recorded footage.
 - `audio` — transcription, speakers, narration, music and mix.
 - `3d-artist` — 3D models and renders; Blender is optional.
+- `cutout` — background removal with real edges; transparent PNGs and layers.
 - `media-qa` — independent review of finished visual pieces before delivery.
 - `mobile` — mobile implementation.
 - `backend` — data/infrastructure architecture.
